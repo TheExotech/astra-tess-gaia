@@ -7,6 +7,7 @@ authors:
     orcid: "https://orcid.org/0009-0009-5580-494X"
 version: 1.0.1
 date-released: 2026-12-08
+doi: "10.5281/zenodo.24966646"
 license: CC-BY-4.0
 url: "https://github.com/TheExotech/astra-tess-gaia"
 repository-code: "https://github.com/TheExotech/astra-tess-gaia"

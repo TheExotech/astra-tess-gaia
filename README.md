@@ -1,6 +1,9 @@
 # Astra TESS-Gaia: Candidate Dusty Planetary Debris-Disk White Dwarfs and Multi-Year TESS Eclipse Timing Systems
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24966646.svg)](https://doi.org/10.5281/zenodo.24966646)
+
 **Author:** Andrei Tsygankov ([ORCID: 0009-0009-5580-494X](https://orcid.org/0009-0009-5580-494X))  
+**Archival DOI:** [`10.5281/zenodo.24966646`](https://doi.org/10.5281/zenodo.24966646)  
 **Release Date:** `2026-12-08`  
 **Code License:** MIT (`scripts/`)  
 **Text, Plates & Summary Data License:** CC BY 4.0 (`paper/`, `plates/`, `data/`)  
@@ -108,6 +111,7 @@ astra-tess-gaia/
   year         = {2026},
   month        = dec,
   publisher    = {GitHub / Zenodo},
-  url          = {https://github.com/TheExotech/astra-tess-gaia}
+  doi          = {10.5281/zenodo.24966646},
+  url          = {https://doi.org/10.5281/zenodo.24966646}
 }
 ```
