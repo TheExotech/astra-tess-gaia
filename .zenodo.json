@@ -1,0 +1,29 @@
+{
+  "title": "Astra TESS-Gaia: Candidate Dusty Planetary Debris-Disk White Dwarfs and Multi-Year TESS Eclipse Timing Systems",
+  "description": "Cross-catalog astrophysical screening of NASA TESS (Sectors 1-103, 2018-2026), ESA Gaia DR3, CatWISE2020, and DESI Legacy Survey DR10 imaging. Identifies two unblended dusty planetary debris-disk white dwarf candidates (WDJ004034.81-140843.79 / PB 8461 and WDJ034906.67-141827.13) and two unrecorded multi-year TESS eclipse timing variation systems (TIC 404927661 / HD 38600 and TIC 219780464).",
+  "creators": [
+    {
+      "name": "Tsygankov, Andrei",
+      "orcid": "0009-0009-5580-494X"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "astrophysics",
+    "white dwarfs",
+    "debris disks",
+    "TESS",
+    "Gaia DR3",
+    "eclipse timing variations",
+    "multiple stars"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/TheExotech/astra-tess-gaia",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
