@@ -5,7 +5,7 @@ authors:
   - family-names: Tsygankov
     given-names: Andrei
     orcid: "https://orcid.org/0009-0009-5580-494X"
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-12-08
 license: CC-BY-4.0
 url: "https://github.com/TheExotech/astra-tess-gaia"
